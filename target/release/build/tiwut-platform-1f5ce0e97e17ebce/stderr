@@ -1,0 +1,4 @@
+src/macos_fonts.m:287:82: warning: implicit conversion from enumeration type 'enum CGImageAlphaInfo' to different enumeration type 'CGBitmapInfo' (aka 'enum CGBitmapInfo') [-Wimplicit-enum-enum-cast]
+  287 |         ctx = CGBitmapContextCreate(buf, (size_t)w, (size_t)h, 8, (size_t)w, cs, kCGImageAlphaNone);
+      |               ~~~~~~~~~~~~~~~~~~~~~                                              ^~~~~~~~~~~~~~~~~
+1 warning generated.

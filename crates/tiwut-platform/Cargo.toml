@@ -1,0 +1,6 @@
+[package]
+name = "tiwut-platform"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]

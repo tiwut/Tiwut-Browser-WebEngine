@@ -1,0 +1,13 @@
+[package]
+name = "tiwut-renderer"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+tiwut-platform.workspace = true
+tiwut-ipc.workspace = true
+tiwut-dom.workspace = true
+tiwut-js.workspace = true
+tiwut-layout.workspace = true
+tiwut-gfx.workspace = true
+tiwut-net.workspace = true

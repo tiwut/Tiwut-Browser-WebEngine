@@ -1,0 +1,7 @@
+[package]
+name = "tiwut-js"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+tiwut-dom.workspace = true

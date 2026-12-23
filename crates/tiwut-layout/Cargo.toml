@@ -1,0 +1,9 @@
+[package]
+name = "tiwut-layout"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+tiwut-dom.workspace = true
+tiwut-gfx.workspace = true
+tiwut-platform.workspace = true

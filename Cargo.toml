@@ -1,0 +1,39 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/tiwut-platform",
+    "crates/tiwut-gfx",
+    "crates/tiwut-ipc",
+    "crates/tiwut-net",
+    "crates/tiwut-dom",
+    "crates/tiwut-js",
+    "crates/tiwut-layout",
+    "crates/tiwut-renderer",
+    "crates/tiwut-browser",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+authors = ["Tiwut"]
+
+[workspace.dependencies]
+tiwut-platform = { path = "crates/tiwut-platform" }
+tiwut-gfx = { path = "crates/tiwut-gfx" }
+tiwut-ipc = { path = "crates/tiwut-ipc" }
+tiwut-net = { path = "crates/tiwut-net" }
+tiwut-dom = { path = "crates/tiwut-dom" }
+tiwut-js = { path = "crates/tiwut-js" }
+tiwut-layout = { path = "crates/tiwut-layout" }
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
+webpki-roots = "1.0"
+
+[profile.dev]
+opt-level = 1
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true

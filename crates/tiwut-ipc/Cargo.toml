@@ -1,0 +1,7 @@
+[package]
+name = "tiwut-ipc"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+tiwut-platform.workspace = true

@@ -1,0 +1,7 @@
+[package]
+name = "tiwut-gfx"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+tiwut-platform.workspace = true

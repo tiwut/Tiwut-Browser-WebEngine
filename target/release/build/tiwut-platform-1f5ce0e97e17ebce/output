@@ -1,0 +1,13 @@
+cargo:rerun-if-changed=src/unix_sys.c
+cargo:rerun-if-changed=src/macos_sandbox.m
+cargo:rerun-if-changed=src/macos_fonts.m
+cargo:rerun-if-changed=src/macos_window.m
+cargo:rustc-link-lib=framework=AppKit
+cargo:rustc-link-lib=framework=CoreGraphics
+cargo:rustc-link-lib=framework=CoreText
+cargo:rustc-link-lib=framework=CoreFoundation
+cargo:rustc-link-lib=framework=QuartzCore
+cargo:rustc-link-lib=framework=Metal
+cargo:rustc-link-lib=framework=ImageIO
+cargo:rustc-link-search=native=/Users/tiwut/Documents/Tiwut-Browser/target/release/build/tiwut-platform-1f5ce0e97e17ebce/out
+cargo:rustc-link-lib=static=tiwut_platform_native

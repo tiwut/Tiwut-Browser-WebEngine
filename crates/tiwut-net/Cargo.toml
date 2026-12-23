@@ -1,0 +1,9 @@
+[package]
+name = "tiwut-net"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+tiwut-gfx.workspace = true
+rustls.workspace = true
+webpki-roots.workspace = true
